@@ -1,0 +1,77 @@
+{
+  "prices": [
+    {
+      "id": "basic",
+      "name": "Basic Plan",
+      "price": 62500,
+      "currency": "LKR",
+      "description": "Perfect to get started",
+      "features": [
+        "1 Year free maintenance",
+        "24/7 technical support",
+        "10 rounds of revision",
+        "Up to 5 custom pages",
+        "Modern dark theme setup",
+        "Basic contact forms",
+        "Foundational SEO setup",
+        "Free SSL certificate"
+      ],
+      "deliveryTime": "5 Days",
+      "category": "default",
+      "active": true
+    },
+    {
+      "id": "advance",
+      "name": "Advance Plan",
+      "price": 125000,
+      "currency": "LKR",
+      "description": "Growth engine for your business",
+      "features": [
+        "1 Year free maintenance",
+        "24/7 technical support",
+        "20 rounds of revision",
+        "Free premium hosting (1 Yr)",
+        "Up to 10 pages",
+        "Layered glassmorphism UI",
+        "E-commerce ready",
+        "Core Web Vitals optimization",
+        "WAF (firewall) setup"
+      ],
+      "deliveryTime": "10-12 Days",
+      "category": "default",
+      "active": true
+    },
+    {
+      "id": "premium",
+      "name": "Premium Plan",
+      "price": 250000,
+      "currency": "LKR",
+      "description": "Ultimate package with animations and SEO",
+      "features": [
+        "1 Year free maintenance",
+        "24/7 technical support",
+        "Unlimited design revisions",
+        "Free premium hosting (1 Yr)",
+        "Unlimited custom pages",
+        "Full bespoke animated design",
+        "Custom 3D & advanced animations",
+        "Advanced schema markup & PWA ready",
+        "WAF setup, WCAG basic compliance"
+      ],
+      "deliveryTime": "15-25 Days",
+      "category": "default",
+      "active": true
+    }
+  ],
+  "offers": [
+    {
+      "id": "new-year",
+      "title": "New Year Offer",
+      "details": "Save 10% on any plan this month",
+      "active": true,
+      "expiresAt": null
+    }
+  ],
+  "updatedAt": "2025-01-01T00:00:00.000Z"
+}
+

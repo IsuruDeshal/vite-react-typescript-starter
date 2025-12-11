@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <!-- Enhanced gradient for better mobile visibility -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a001a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#000000;stop-opacity:1" />
+    </linearGradient>
+
+    <!-- Brighter gradient for mobile screens -->
+    <linearGradient id="cGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00E5FF;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#B975FF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00E5FF;stop-opacity:1" />
+    </linearGradient>
+
+    <!-- Stronger glow for mobile visibility -->
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Drop shadow for depth on small screens -->
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#00D9FF" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <!-- Background with rounded corners -->
+  <rect width="100" height="100" fill="url(#bgGradient)" rx="20"/>
+
+  <!-- Outer glow ring for better visibility on mobile -->
+  <circle cx="50" cy="50" r="42" fill="none" stroke="url(#cGradient)" stroke-width="1" opacity="0.3"/>
+
+  <!-- Letter C with enhanced neon effect - optimized size for mobile -->
+  <text
+    x="50"
+    y="73"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="68"
+    font-weight="900"
+    text-anchor="middle"
+    fill="url(#cGradient)"
+    filter="url(#glow)"
+    stroke="url(#cGradient)"
+    stroke-width="1"
+  >C</text>
+
+  <!-- Code brackets - slightly larger for mobile visibility -->
+  <text
+    x="18"
+    y="26"
+    font-family="Courier New, monospace"
+    font-size="14"
+    font-weight="bold"
+    fill="#00E5FF"
+    opacity="0.4"
+  >&lt;/&gt;</text>
+</svg>
+
